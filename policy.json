@@ -1,0 +1,152 @@
+{
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
+          }
+        ]
+      }
+    ],
+    "redirects": []
+  },
+  "domains": [
+    {
+      "name": "www.ennishvac.us",
+      "apexName": "ennishvac.us",
+      "redirect": "ennishvac.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "ennishvac.us",
+      "apexName": "ennishvac.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/2a5c0c7b025e7c1a13a2ff840b90c3ea.txt",
+    "/about/index.html",
+    "/apple-touch-icon.png",
+    "/assets/ac-installation-1200.webp",
+    "/assets/ac-installation-1800.webp",
+    "/assets/ac-installation-640.webp",
+    "/assets/ac-installation.jpg",
+    "/assets/ac-maintenance-1200.webp",
+    "/assets/ac-maintenance-1800.webp",
+    "/assets/ac-maintenance-640.webp",
+    "/assets/ac-maintenance.jpg",
+    "/assets/ac-repair-1200.webp",
+    "/assets/ac-repair-1800.webp",
+    "/assets/ac-repair-640.webp",
+    "/assets/ac-repair.jpg",
+    "/assets/duct-services-1200.webp",
+    "/assets/duct-services-1800.webp",
+    "/assets/duct-services-640.webp",
+    "/assets/duct-services.jpg",
+    "/assets/favicon.svg",
+    "/assets/g-wall-1200.webp",
+    "/assets/g-wall-1800.webp",
+    "/assets/g-wall-640.webp",
+    "/assets/g-wall.jpg",
+    "/assets/g-wrench-1200.webp",
+    "/assets/g-wrench-1800.webp",
+    "/assets/g-wrench-640.webp",
+    "/assets/g-wrench.jpg",
+    "/assets/heating-repair-1200.webp",
+    "/assets/heating-repair-1800.webp",
+    "/assets/heating-repair-640.webp",
+    "/assets/heating-repair.jpg",
+    "/assets/hero-1200.webp",
+    "/assets/hero-640.webp",
+    "/assets/hero.jpg",
+    "/assets/loc-ennis-1200.webp",
+    "/assets/loc-ennis-1800.webp",
+    "/assets/loc-ennis-640.webp",
+    "/assets/loc-ennis.jpg",
+    "/assets/loc-ferris-1200.webp",
+    "/assets/loc-ferris-1800.webp",
+    "/assets/loc-ferris-640.webp",
+    "/assets/loc-ferris.jpg",
+    "/assets/loc-palmer-1200.webp",
+    "/assets/loc-palmer-1800.webp",
+    "/assets/loc-palmer-640.webp",
+    "/assets/loc-palmer.jpg",
+    "/assets/loc-waxahachie-1200.webp",
+    "/assets/loc-waxahachie-1800.webp",
+    "/assets/loc-waxahachie-640.webp",
+    "/assets/loc-waxahachie.jpg",
+    "/assets/logo-1200.png",
+    "/assets/logo.svg",
+    "/assets/site.css",
+    "/assets/site.js",
+    "/blog/attic-ducts-clay-soil-ennis-cooling-bills/index.html",
+    "/blog/get-your-heating-ready-before-the-first-north-texas-freeze/index.html",
+    "/blog/index.html",
+    "/blog/repair-or-replace-your-ac-ellis-county/index.html",
+    "/blog/what-to-check-before-you-call-for-ac-service/index.html",
+    "/contact/index.html",
+    "/faq/index.html",
+    "/favicon.ico",
+    "/gallery/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/locations/ennis-tx/ac-installation-ennis/index.html",
+    "/locations/ennis-tx/ac-maintenance-ennis/index.html",
+    "/locations/ennis-tx/ac-repair-ennis/index.html",
+    "/locations/ennis-tx/duct-services-ennis/index.html",
+    "/locations/ennis-tx/heating-repair-ennis/index.html",
+    "/locations/ennis-tx/index.html",
+    "/locations/ferris-tx/ac-installation-ferris/index.html",
+    "/locations/ferris-tx/ac-maintenance-ferris/index.html",
+    "/locations/ferris-tx/ac-repair-ferris/index.html",
+    "/locations/ferris-tx/duct-services-ferris/index.html",
+    "/locations/ferris-tx/heating-repair-ferris/index.html",
+    "/locations/ferris-tx/index.html",
+    "/locations/index.html",
+    "/locations/palmer-tx/ac-installation-palmer/index.html",
+    "/locations/palmer-tx/ac-maintenance-palmer/index.html",
+    "/locations/palmer-tx/ac-repair-palmer/index.html",
+    "/locations/palmer-tx/duct-services-palmer/index.html",
+    "/locations/palmer-tx/heating-repair-palmer/index.html",
+    "/locations/palmer-tx/index.html",
+    "/locations/waxahachie-tx/ac-installation-waxahachie/index.html",
+    "/locations/waxahachie-tx/ac-maintenance-waxahachie/index.html",
+    "/locations/waxahachie-tx/ac-repair-waxahachie/index.html",
+    "/locations/waxahachie-tx/duct-services-waxahachie/index.html",
+    "/locations/waxahachie-tx/heating-repair-waxahachie/index.html",
+    "/locations/waxahachie-tx/index.html",
+    "/reviews/index.html",
+    "/robots.txt",
+    "/services/ac-installation/index.html",
+    "/services/ac-maintenance/index.html",
+    "/services/ac-repair/index.html",
+    "/services/duct-services/index.html",
+    "/services/heating-repair/index.html",
+    "/services/index.html",
+    "/sitemap.xml"
+  ]
+}
